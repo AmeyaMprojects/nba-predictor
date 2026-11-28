@@ -3475,3 +3475,4 @@
 {"game_date":"2026-11-29","game_time":"06:00(ET)","kind":"set","matchup":"ATL@NYK","player":"Newell,Asa","player_display":"Newell,Asa","reason":"Injury/Illness-LeftGreatToeSurgery","status":"Out","team":"ATL","team_display":"AtlantaHawks"}
 {"game_date":"2026-11-29","game_time":"06:00(ET)","kind":"set","matchup":"ATL@NYK","player":"Veesaar,Henri","player_display":"Veesaar,Henri","reason":"Injury/Illness-RightACLRepair/Surgery","status":"Out","team":"ATL","team_display":"AtlantaHawks"}
 {"game_date":"2026-11-29","game_time":"06:00(ET)","kind":"set","matchup":"ATL@NYK","player":"Wilson,Jalen","player_display":"Wilson,Jalen","reason":"GLeague-Two-Way","status":"Doubtful","team":"ATL","team_display":"AtlantaHawks"}
+{"content_sha":"7e468846130d73bb43e5d2ef6f7a49b15f8de3879dcf831d3bcb2265068f465f","fetched_at":"2026-11-28T22:22:00.911131+00:00","kind":"report","report_at":"2026-11-28T22:15:00+00:00","rows":93,"source_key":"Injury-Report_2026-11-28_05_15PM.pdf","v":1}
