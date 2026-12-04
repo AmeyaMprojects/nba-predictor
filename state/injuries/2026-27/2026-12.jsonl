@@ -910,3 +910,4 @@
 {"game_date":"2026-12-04","game_time":"07:00(ET)","kind":"set","matchup":"PHI@ATL","player":"Castro,Rafael","player_display":"Castro,Rafael","reason":"GLeague-Two-Way","status":"Out","team":"ATL","team_display":"AtlantaHawks"}
 {"game_date":"2026-12-04","game_time":"07:00(ET)","kind":"set","matchup":"PHI@ATL","player":"Wilson,Jalen","player_display":"Wilson,Jalen","reason":"GLeague-Two-Way","status":"Out","team":"ATL","team_display":"AtlantaHawks"}
 {"content_sha":"cb8c0de32305c7e6cf62070cbee61f2f17af0e99ad3d80db390197ad896571c2","fetched_at":"2026-12-04T23:22:01.119503+00:00","kind":"report","report_at":"2026-12-04T23:15:00+00:00","rows":23,"source_key":"Injury-Report_2026-12-04_06_15PM.pdf","v":1}
+{"content_sha":"cb8c0de32305c7e6cf62070cbee61f2f17af0e99ad3d80db390197ad896571c2","fetched_at":"2026-12-04T23:37:01.137899+00:00","kind":"report","report_at":"2026-12-04T23:30:00+00:00","rows":23,"source_key":"Injury-Report_2026-12-04_06_30PM.pdf","v":1}
