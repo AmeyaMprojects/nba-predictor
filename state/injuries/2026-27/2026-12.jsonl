@@ -1099,3 +1099,4 @@
 {"game_date":"2026-12-06","game_time":"09:00(ET)","kind":"set","matchup":"SAC@DEN","player":"Mogbo,Jonathan","player_display":"Mogbo,Jonathan","reason":"GLeague-Two-Way","status":"Out","team":"SAC","team_display":"SacramentoKings"}
 {"game_date":"2026-12-06","game_time":"09:00(ET)","kind":"set","matchup":"SAC@DEN","player":"Pedulla,Sean","player_display":"Pedulla,Sean","reason":"GLeague-Two-Way","status":"Out","team":"SAC","team_display":"SacramentoKings"}
 {"game_date":"2026-12-06","game_time":"09:00(ET)","kind":"set","matchup":"SAC@DEN","player":"Simmons,Ben","player_display":"Simmons,Ben","reason":"Injury/Illness-RightAchillesTendonRepair/Surgery","status":"Out","team":"SAC","team_display":"SacramentoKings"}
+{"content_sha":"ea2c1138ae9e21a226d2d137c6830b240a6ae9f6107622f1f3fd037c8ec8994b","fetched_at":"2026-12-05T23:37:01.132918+00:00","kind":"report","report_at":"2026-12-05T23:30:00+00:00","rows":67,"source_key":"Injury-Report_2026-12-05_06_30PM.pdf","v":1}
