@@ -1701,3 +1701,4 @@
 {"game_date":"2026-12-10","game_time":"07:00(ET)","kind":"set","matchup":"CHI@ORL","player":"Sellers,Jaylin","player_display":"Sellers,Jaylin","reason":"GLeague-Two-Way","status":"Out","team":"CHI","team_display":"ChicagoBulls"}
 {"game_date":"2026-12-10","game_time":"07:00(ET)","kind":"set","matchup":"CHI@ORL","player":"Swain,Dailyn","player_display":"Swain,Dailyn","reason":"GLeague-OnAssignment","status":"Out","team":"CHI","team_display":"ChicagoBulls"}
 {"game_date":"2026-12-10","game_time":"07:00(ET)","kind":"set","matchup":"CHI@ORL","player":"Wilson,Caleb","player_display":"Wilson,Caleb","reason":"Injury/Illness-RightMetacarpalFracture","status":"Out","team":"CHI","team_display":"ChicagoBulls"}
+{"content_sha":"ec90c837138d712f97b96f79dabbb82e9773665c6004703f43a4670947b982e2","fetched_at":"2026-12-09T19:52:01.000470+00:00","kind":"report","report_at":"2026-12-09T19:45:00+00:00","rows":11,"source_key":"Injury-Report_2026-12-09_02_45PM.pdf","v":1}
