@@ -1776,3 +1776,4 @@
 {"game_date":"2026-12-10","game_time":"08:00(ET)","kind":"set","matchup":"TOR@MIL","player":"Leonard,Kawhi","player_display":"Leonard,Kawhi","reason":"GLeague-OnAssignment","status":"Out","team":"TOR","team_display":"TorontoRaptors"}
 {"game_date":"2026-12-10","game_time":"08:00(ET)","kind":"set","matchup":"TOR@MIL","player":"McCullarJr.,Kevin","player_display":"McCullarJr.,Kevin","reason":"GLeague-Two-Way","status":"Out","team":"TOR","team_display":"TorontoRaptors"}
 {"game_date":"2026-12-10","game_time":"08:00(ET)","kind":"set","matchup":"TOR@MIL","player":"Smith,Malachi","player_display":"Smith,Malachi","reason":"GLeague-Two-Way","status":"Out","team":"TOR","team_display":"TorontoRaptors"}
+{"content_sha":"c5d03eb129d31dde68984bb784504620e113d1cc71855958cc5e7c6b05bce252","fetched_at":"2026-12-09T22:52:00.943791+00:00","kind":"report","report_at":"2026-12-09T22:45:00+00:00","rows":74,"source_key":"Injury-Report_2026-12-09_05_45PM.pdf","v":1}
