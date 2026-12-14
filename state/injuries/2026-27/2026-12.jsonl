@@ -2916,3 +2916,4 @@
 {"game_date":"2026-12-14","game_time":"08:00(ET)","kind":"set","matchup":"MIA@CHI","player":"Miller,Leonard","player_display":"Miller,Leonard","reason":"Injury/Illness-Illness","status":"Doubtful","team":"CHI","team_display":"ChicagoBulls"}
 {"game_date":"2026-12-14","game_time":"08:00(ET)","kind":"set","matchup":"MIA@CHI","player":"Sellers,Jaylin","player_display":"Sellers,Jaylin","reason":"GLeague-Two-Way","status":"Out","team":"CHI","team_display":"ChicagoBulls"}
 {"game_date":"2026-12-14","game_time":"08:00(ET)","kind":"set","matchup":"MIA@CHI","player":"Wilson,Caleb","player_display":"Wilson,Caleb","reason":"Injury/Illness-RightMetacarpalFracture","status":"Out","team":"CHI","team_display":"ChicagoBulls"}
+{"content_sha":"8ec322e1d68f5f683310851762df8cbad6539208f7c58a47ddabb3b4ff342fbc","fetched_at":"2026-12-14T17:07:00.893292+00:00","kind":"report","report_at":"2026-12-14T17:00:00+00:00","rows":78,"source_key":"Injury-Report_2026-12-14_12_00PM.pdf","v":1}
