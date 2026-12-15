@@ -3020,3 +3020,4 @@
 {"game_date":"2026-12-14","game_time":"08:00(ET)","kind":"set","matchup":"MIL@DAL","player":"Lawal,Tobi","player_display":"Lawal,Tobi","reason":"GLeague-Two-Way","status":"Out","team":"DAL","team_display":"DallasMavericks"}
 {"game_date":"2026-12-14","game_time":"08:30(ET)","kind":"set","matchup":"NYK@HOU","player":"Drummond,Andre","player_display":"Drummond,Andre","reason":"Injury/Illness-Illness","status":"Available","team":"NYK","team_display":"NewYorkKnicks"}
 {"game_date":"2026-12-14","game_time":"09:00(ET)","kind":"set","matchup":"ATL@PHX","player":"Peat,Koa","player_display":"Peat,Koa","reason":"Injury/Illness-LeftAnkleSoreness","status":"Questionable","team":"PHX","team_display":"PhoenixSuns"}
+{"content_sha":"b98b861b17bdd25bf55246d7613abdcb5e4feb3549c0755dcec2500e5505c222","fetched_at":"2026-12-15T00:22:01.162791+00:00","kind":"report","report_at":"2026-12-15T00:15:00+00:00","rows":120,"source_key":"Injury-Report_2026-12-14_07_15PM.pdf","v":1}
