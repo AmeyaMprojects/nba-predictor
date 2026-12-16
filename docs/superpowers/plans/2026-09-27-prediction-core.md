@@ -532,9 +532,7 @@ Expected: all pass. The real-archive city-coverage test must PASS, not SKIP (Tas
 
 ```bash
 git add src/predictor/model tests/model_fixtures.py tests/test_model_cities.py tests/test_model_venues.py
-git commit -m "feat: add the arena city table and a static venue index for the model
-
-Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>"
+git commit -m "feat: add the arena city table and a static venue index for the model"
 ```
 
 ---
@@ -754,9 +752,7 @@ Expected: all pass.
 
 ```bash
 git add src/predictor/model/ratings.py tests/test_model_ratings.py
-git commit -m "feat: add point-based team ratings with a running home-court estimate
-
-Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>"
+git commit -m "feat: add point-based team ratings with a running home-court estimate"
 ```
 
 ---
@@ -995,9 +991,7 @@ Expected: all pass.
 
 ```bash
 git add src/predictor/model/adjustments.py tests/test_model_adjustments.py
-git commit -m "feat: add rest, travel and altitude adjustments from past games only
-
-Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>"
+git commit -m "feat: add rest, travel and altitude adjustments from past games only"
 ```
 
 ---
@@ -1583,9 +1577,7 @@ Expected: all pass. Hand-check `test_prediction_by_hand` against the arithmetic 
 
 ```bash
 git add src/predictor/model/settings.py src/predictor/model/stage1.py tests/test_model_settings.py tests/test_model_stage1.py
-git commit -m "feat: add the stage 1 predictor that learns only through the as-of view
-
-Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>"
+git commit -m "feat: add the stage 1 predictor that learns only through the as-of view"
 ```
 
 ---
@@ -2042,9 +2034,7 @@ Expected: all pass, including `test_committed_settings_reproduce_from_the_real_a
 
 ```bash
 git add pyproject.toml uv.lock src/predictor/model/fit.py src/predictor/model/adjustments.py src/predictor/model/stage1_settings.json src/predictor/cli.py tests/test_model_fit.py
-git commit -m "feat: fit stage 1 settings on past seasons only and commit them
-
-Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>"
+git commit -m "feat: fit stage 1 settings on past seasons only and commit them"
 ```
 
 ---
@@ -2384,9 +2374,7 @@ Do not tune anything to change the numbers. Report them as they are.
 
 ```bash
 git add src/predictor/backtest/report.py src/predictor/cli.py tests/test_backtest_report.py tests/test_model_backtest.py
-git commit -m "feat: score stage 1 on held-out test seasons with a per-season table
-
-Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>"
+git commit -m "feat: score stage 1 on held-out test seasons with a per-season table"
 ```
 
 ---

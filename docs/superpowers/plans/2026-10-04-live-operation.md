@@ -146,7 +146,7 @@ Commit: `feat: predict today's slate into an append-only log and grade it once r
 - `commit_and_push(repo_dir, paths: list[Path], message: str, push: bool = True) -> PublishResult`
   - If the branch is not `main`: return `committed=False`, with a message saying the log was written but not committed because the checkout is on `<branch>`.
   - `git add -- <paths>` (only these). If nothing is staged, `committed=False`.
-  - `git commit -m <message>` (the message includes the predicted date, e.g. `predictions: 2026-10-21 slate`, followed by a blank line and `Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>`).
+  - `git commit -m <message>` (the message includes the predicted date, e.g. `predictions: 2026-10-21 slate`).
   - If `push` is set: `git push origin main` with a 60 s timeout. On failure, `pushed=False` and the message says the commit is kept and the next run will push it.
   - If there is no `origin` remote: `pushed=False`, with "no GitHub remote configured yet".
   - All git calls use `subprocess.run([...], cwd=repo_dir, capture_output=True, text=True, timeout=…)` with no shell.
