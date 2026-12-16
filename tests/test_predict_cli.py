@@ -155,7 +155,7 @@ def test_predict_today_happy_path_predicts_commits_and_pushes(tmp_path, monkeypa
     remote_log = _git(remote_dir, "log", "--format=%s%n%b", "main")
     assert remote_log.returncode == 0
     assert "predictions: 2026-11-10 slate" in remote_log.stdout
-    assert "Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>" in remote_log.stdout
+    assert "Co-Authored-By" not in remote_log.stdout
 
 
 def test_no_push_flag_commits_locally_but_does_not_push(tmp_path, monkeypatch):
@@ -939,7 +939,7 @@ def test_capture_results_grades_new_finals_and_publishes_them(tmp_path, monkeypa
     assert message == "predictions: grades 2026-11-09"
     remote_log = _git(remote_dir, "log", "-1", "--format=%s%n%b", "main").stdout
     assert remote_log.startswith("predictions: grades 2026-11-09")
-    assert "Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>" in remote_log
+    assert "Co-Authored-By" not in remote_log
 
 
 def test_capture_results_with_nothing_new_retries_an_earlier_failed_push(tmp_path, monkeypatch):
