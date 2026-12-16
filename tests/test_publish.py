@@ -97,7 +97,7 @@ def test_commit_and_push_on_main_succeeds_and_remote_has_it(tmp_path):
     remote_log = _git(remote, "log", "--format=%s%n%b", "main")
     assert remote_log.returncode == 0
     assert "predictions: 2026-10-21 slate" in remote_log.stdout
-    assert "Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>" in remote_log.stdout
+    assert "Co-Authored-By" not in remote_log.stdout
 
 
 # --- not on main -----------------------------------------------------------

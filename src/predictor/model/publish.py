@@ -64,12 +64,6 @@ from dataclasses import dataclass
 from pathlib import Path
 from typing import Literal
 
-# Mirrors the attribution the live-operation brief specifies for the daily
-# automated prediction commits -- unrelated to (and independent of) whatever
-# trailer the person/agent implementing THIS module itself uses for their own
-# commit to this repository.
-_COAUTHOR_TRAILER = "Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>"
-
 _GIT_TIMEOUT = 30.0
 _PUSH_TIMEOUT = 60.0
 
@@ -372,7 +366,7 @@ def commit_and_push(
     if staged.returncode == 0:
         return PublishResult(committed=False, pushed=False, message=NOTHING_TO_COMMIT)
 
-    full_message = f"{message}\n\n{_COAUTHOR_TRAILER}\n"
+    full_message = f"{message}\n"
     # `--only -- <paths>`: commit ONLY these paths' content, regardless of
     # anything else sitting in the index -- a pre-staged file (e.g. a
     # secret a human was about to commit themselves) is never swept in, and
