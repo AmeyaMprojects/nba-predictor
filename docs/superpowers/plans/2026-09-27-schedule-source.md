@@ -281,9 +281,7 @@ Expected: all pass; the total is 347 + the new tests. `test_point_in_time_tables
 
 ```bash
 git add src/predictor/db.py src/predictor/asof.py src/predictor/config.py src/predictor/status.py tests/test_config.py tests/test_db.py tests/test_status.py
-git commit -m "feat: add the schedule point-in-time table and its freshness check
-
-Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>"
+git commit -m "feat: add the schedule point-in-time table and its freshness check"
 ```
 
 ---
@@ -636,9 +634,7 @@ Expected: all pass.
 
 ```bash
 git add src/predictor/sources/schedule.py tests/test_schedule_parse.py
-git commit -m "feat: parse the league schedule, dropping every outcome field
-
-Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>"
+git commit -m "feat: parse the league schedule, dropping every outcome field"
 ```
 
 ---
@@ -935,9 +931,7 @@ Expected: all pass. `test_no_physical_table_name_appears_outside_db_and_asof` mu
 
 ```bash
 git add src/predictor/sources/schedule.py tests/test_schedule_ingest.py
-git commit -m "feat: archive and ingest schedule vintages, reporting games-table disagreements
-
-Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>"
+git commit -m "feat: archive and ingest schedule vintages, reporting games-table disagreements"
 ```
 
 ---
@@ -1274,9 +1268,7 @@ Expected: all pass, including every existing `test_news_cli.py` test.
 
 ```bash
 git add src/predictor/db.py src/predictor/cli.py tests/test_db.py tests/test_schedule_cli.py
-git commit -m "feat: add ingest-schedule, and wait out write locks in both scheduled jobs
-
-Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>"
+git commit -m "feat: add ingest-schedule, and wait out write locks in both scheduled jobs"
 ```
 
 ---
@@ -1903,9 +1895,7 @@ underlying rate over an honest denominator.
 Across all seasons the schedule matches the most recent pre-game injury
 report on every one of the 7,200 games both sources cover; the three games
 where a day-before report showed an earlier time were moved later, which
-the game-day report confirms.
-
-Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>"
+the game-day report confirms."
 ```
 
 ---
@@ -2104,9 +2094,7 @@ Expected: `schedule 2026-27: ~1,267 games saved` in the out log, and an empty er
 
 ```bash
 git add scripts/com.predictor.schedule.plist scripts/install_schedule.sh tests/test_launchd.py
-git commit -m "feat: archive the schedule daily at 10:30 via its own launchd job
-
-Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>"
+git commit -m "feat: archive the schedule daily at 10:30 via its own launchd job"
 ```
 
 ---
@@ -2154,13 +2142,9 @@ Expected: a `schedule` line that is fresh. `injury_status` stays STALE (a known,
 
 ```bash
 git add docs/superpowers/specs/2026-09-22-nba-predictor-design.md
-git commit -m "docs: correct the schedule cross-validation claim across all seasons
-
-Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>"
+git commit -m "docs: correct the schedule cross-validation claim across all seasons"
 git checkout main
-git merge --no-ff schedule-source -m "Merge schedule-source: league schedule as the tip-off source (sub-project 2.5)
-
-Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>"
+git merge --no-ff schedule-source -m "Merge schedule-source: league schedule as the tip-off source (sub-project 2.5)"
 uv run pytest -q
 ```
 
@@ -2168,7 +2152,7 @@ Expected: all pass on `main`.
 
 - [ ] **Step 4: Update project memory**
 
-In `/Users/meya/.claude/projects/-Users-meya-projects-predictor/memory/`, create `project_schedule_source.md` recording:
+In the project's memory folder, create `project_schedule_source.md` recording:
 - Sub-project 2.5 is merged; the test count; the new baseline (8,289 games, 55.2%).
 - The daily 10:30 job.
 - The `isNeutral` finding.

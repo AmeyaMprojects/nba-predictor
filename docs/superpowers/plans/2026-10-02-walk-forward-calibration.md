@@ -142,9 +142,7 @@ The fit now runs on 2019-26 with the old grid; the values will change. The suite
 
 ```bash
 git add -A src/predictor/model/settings.py src/predictor/model/fit.py src/predictor/model/stage1_settings.json src/predictor/cli.py pyproject.toml tests/
-git commit -m "feat: retire 2023-26 as the test; seven tuning seasons, 2026-27 live test, settings v2
-
-Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>"
+git commit -m "feat: retire 2023-26 as the test; seven tuning seasons, 2026-27 live test, settings v2"
 ```
 
 ---
@@ -363,9 +361,7 @@ uv run predictor fit-model
 uv run pytest -q
 uv run pytest -m slow -q
 git add -A src/predictor/model/ tests/
-git commit -m "feat: shared settings-selection engine with recency weights and a wider grid
-
-Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>"
+git commit -m "feat: shared settings-selection engine with recency weights and a wider grid"
 ```
 
 Report `fit-model`'s output and its wall-clock time; it should be at most about 3 minutes. Over 6 minutes, report DONE_WITH_CONCERNS with a profile.

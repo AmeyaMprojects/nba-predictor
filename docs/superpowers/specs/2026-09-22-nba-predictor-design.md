@@ -22,8 +22,8 @@ The system is considered working when it produces, unattended, a daily brief the
 ## Constraints
 
 - **Free data sources only.** No paid API integrations, no subscriptions.
-- **No LLM in the pipeline.** User has Claude Pro chat but no API key. The pipeline emits structured factual briefs; prose is written by the user or by pasting into a chat LLM. The pipeline stays deterministic and testable.
-- **User does not write code.** All implementation by Claude. One-command entry points, plain-English errors, no step requiring the user to debug Python.
+- **No LLM in the pipeline.** There is no LLM API key. The pipeline emits structured factual briefs; prose is written by the user or by pasting into a chat LLM. The pipeline stays deterministic and testable.
+- **User does not write code.** One-command entry points, plain-English errors, no step requiring the user to debug Python.
 - **Local only.** macOS, no server, no cloud, no containers.
 - **Python 3.14.** Verified 2026-09-22 that `nba_api` 1.11.4, `duckdb` 1.5.5, `pandas` 3.0.6 and `pdfplumber` all install and function on 3.14.6, including a live NBA stats API call. Environments managed with `uv`.
 - **Time budget:** heavy (15-20+ hrs/week), roughly three weeks to opening night.
@@ -563,7 +563,7 @@ All output is structured facts with numbers attached, formatted for the user to 
 ### Briefs
 
 - **Daily slate brief** — one markdown file per game day. Per game: prediction and win probability, additive factor breakdown, market comparison, leverage score, storylines, and watch points. Scannable in two minutes.
-- **Deep-dive brief** — the highest-leverage game, expanded. Built to be LLM-legible: labeled sections, explicit numbers, minimal prose. This is the file pasted into Claude Pro.
+- **Deep-dive brief** — the highest-leverage game, expanded. Built to be LLM-legible: labeled sections, explicit numbers, minimal prose. This is the file pasted into a chat LLM.
 
 ### Charts
 
