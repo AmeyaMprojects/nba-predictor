@@ -4498,3 +4498,4 @@
 {"game_date":"2026-12-19","game_time":"09:00(ET)","kind":"set","matchup":"LAL@DEN","player":"HolmesII,DaRon","player_display":"HolmesII,DaRon","reason":"GLeague-OnAssignment","status":"Out","team":"DEN","team_display":"DenverNuggets"}
 {"game_date":"2026-12-19","game_time":"09:00(ET)","kind":"set","matchup":"LAL@DEN","player":"Hopkins,Bryce","player_display":"Hopkins,Bryce","reason":"GLeague-Two-Way","status":"Out","team":"DEN","team_display":"DenverNuggets"}
 {"game_date":"2026-12-19","game_time":"09:00(ET)","kind":"set","matchup":"LAL@DEN","player":"JonesJr.,Derrick","player_display":"JonesJr.,Derrick","reason":"TradePending","status":"Available","team":"DEN","team_display":"DenverNuggets"}
+{"content_sha":"4d836ff2ae2e8bf944dea5035d90fe5088277b9aad16382b610a9d85a53e1b48","fetched_at":"2026-12-19T19:37:00.873491+00:00","kind":"report","report_at":"2026-12-19T19:30:00+00:00","rows":52,"source_key":"Injury-Report_2026-12-19_02_30PM.pdf","v":1}
