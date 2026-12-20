@@ -4642,3 +4642,4 @@
 {"game_date":"2026-12-19","game_time":"08:00(ET)","kind":"set","matchup":"CHI@DAL","player":"Jones,Tre","player_display":"Jones,Tre","reason":"-","status":"Available","team":"CHI","team_display":"ChicagoBulls"}
 {"game_date":"2026-12-19","game_time":"08:00(ET)","kind":"set","matchup":"CHI@DAL","player":"Powell,Norman","player_display":"Powell,Norman","reason":"-","status":"Available","team":"CHI","team_display":"ChicagoBulls"}
 {"game_date":"2026-12-19","game_time":"08:00(ET)","kind":"set","matchup":"CHI@DAL","player":"Williams,Patrick","player_display":"Williams,Patrick","reason":"-","status":"Available","team":"CHI","team_display":"ChicagoBulls"}
+{"content_sha":"bf69b31f5aec99568dc11a044dfc6b73a9ff83ee9df4b68c9433c41ab19d299d","fetched_at":"2026-12-20T00:37:01.127389+00:00","kind":"report","report_at":"2026-12-20T00:30:00+00:00","rows":154,"source_key":"Injury-Report_2026-12-19_07_30PM.pdf","v":1}
