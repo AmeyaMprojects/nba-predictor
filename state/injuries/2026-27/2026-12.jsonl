@@ -5189,3 +5189,4 @@
 {"game_date":"2026-12-21","game_time":"10:30(ET)","kind":"set","matchup":"DEN@LAC","player":"Garland,Darius","player_display":"Garland,Darius","reason":"Rest","status":"Out","team":"LAC","team_display":"LAClippers"}
 {"game_date":"2026-12-21","game_time":"10:30(ET)","kind":"set","matchup":"DEN@LAC","player":"Jackson,Isaiah","player_display":"Jackson,Isaiah","reason":"Injury/Illness-Illness","status":"Out","team":"LAC","team_display":"LAClippers"}
 {"game_date":"2026-12-21","game_time":"10:30(ET)","kind":"set","matchup":"DEN@LAC","player":"Miller,Jordan","player_display":"Miller,Jordan","reason":"Injury/Illness-LeftRotatorCuffSurgery","status":"Out","team":"LAC","team_display":"LAClippers"}
+{"content_sha":"b4c1d45a6d1bb4b25c96ffefa21ed4b83d5671dc13b7de55895a1d89d08358c5","fetched_at":"2026-12-21T20:52:00.867669+00:00","kind":"report","report_at":"2026-12-21T20:45:00+00:00","rows":103,"source_key":"Injury-Report_2026-12-21_03_45PM.pdf","v":1}
