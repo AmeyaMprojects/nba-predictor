@@ -5834,3 +5834,4 @@
 {"game_date":"2026-12-23","game_time":"10:00(ET)","kind":"set","matchup":"DAL@SAC","player":"Pedulla,Sean","player_display":"Pedulla,Sean","reason":"GLeague-Two-Way","status":"Out","team":"SAC","team_display":"SacramentoKings"}
 {"game_date":"2026-12-23","game_time":"10:00(ET)","kind":"set","matchup":"DAL@SAC","player":"Plowden,Daeqwon","player_display":"Plowden,Daeqwon","reason":"-","status":"Available","team":"SAC","team_display":"SacramentoKings"}
 {"game_date":"2026-12-23","game_time":"10:00(ET)","kind":"set","matchup":"DAL@SAC","player":"Sabonis,Domantas","player_display":"Sabonis,Domantas","reason":"-","status":"Available","team":"SAC","team_display":"SacramentoKings"}
+{"content_sha":"0ed11c141cf428cafd6da19c16eebda7128a99d079528479355f0aaf21c7e987","fetched_at":"2026-12-23T21:37:00.786160+00:00","kind":"report","report_at":"2026-12-23T21:30:00+00:00","rows":154,"source_key":"Injury-Report_2026-12-23_04_30PM.pdf","v":1}
