@@ -6337,3 +6337,4 @@
 {"game_date":"2026-12-26","game_time":"08:00(ET)","kind":"set","matchup":"DET@CHI","player":"Jones,Isaac","player_display":"Jones,Isaac","reason":"GLeague-Two-Way","status":"Out","team":"DET","team_display":"DetroitPistons"}
 {"game_date":"2026-12-26","game_time":"08:00(ET)","kind":"set","matchup":"DET@CHI","player":"Onyenso,Ugonna","player_display":"Onyenso,Ugonna","reason":"GLeague-Two-Way","status":"Out","team":"DET","team_display":"DetroitPistons"}
 {"game_date":"2026-12-26","game_time":"08:00(ET)","kind":"set","matchup":"DET@CHI","player":"Prince,Taurean","player_display":"Prince,Taurean","reason":"Injury/Illness-RightKneeArthroscopy","status":"Out","team":"DET","team_display":"DetroitPistons"}
+{"content_sha":"e53b3836488c2afd0ef85ed210d45653fd6efbe1c60d7686096fc2633312dfb5","fetched_at":"2026-12-25T23:07:00.896069+00:00","kind":"report","report_at":"2026-12-25T23:00:00+00:00","rows":99,"source_key":"Injury-Report_2026-12-25_06_00PM.pdf","v":1}
