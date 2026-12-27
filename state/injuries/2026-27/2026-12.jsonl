@@ -6858,3 +6858,4 @@
 {"game_date":"2026-12-27","game_time":"08:00(ET)","kind":"set","matchup":"IND@DEN","player":"Nesmith,Aaron","player_display":"Nesmith,Aaron","reason":"Injury/Illness-RightAnkleSoreness","status":"Out","team":"IND","team_display":"IndianaPacers"}
 {"game_date":"2026-12-27","game_time":"08:00(ET)","kind":"set","matchup":"IND@DEN","player":"Sheppard,Ben","player_display":"Sheppard,Ben","reason":"Injury/Illness-LeftMeniscusTear","status":"Out","team":"IND","team_display":"IndianaPacers"}
 {"game_date":"2026-12-27","game_time":"08:00(ET)","kind":"set","matchup":"IND@DEN","player":"Siakam,Pascal","player_display":"Siakam,Pascal","reason":"PersonalReasons","status":"Out","team":"IND","team_display":"IndianaPacers"}
+{"content_sha":"d97a86ba008129cdf66ced5617062d7af0c0413f424bfc1dfa237a259b516325","fetched_at":"2026-12-27T20:22:01.256451+00:00","kind":"report","report_at":"2026-12-27T20:15:00+00:00","rows":113,"source_key":"Injury-Report_2026-12-27_03_15PM.pdf","v":1}
