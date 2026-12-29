@@ -7406,3 +7406,4 @@
 {"game_date":"2026-12-29","game_time":"07:00(ET)","kind":"set","matchup":"CHI@ATL","player":"Swain,Dailyn","player_display":"Swain,Dailyn","reason":"GLeague-OnAssignment","status":"Out","team":"CHI","team_display":"ChicagoBulls"}
 {"game_date":"2026-12-29","game_time":"10:00(ET)","kind":"set","matchup":"PHI@SAC","player":"Murray,Keegan","player_display":"Murray,Keegan","reason":"Injury/Illness-LeftAnkleInjuryManagement","status":"Out","team":"SAC","team_display":"SacramentoKings"}
 {"game_date":"2026-12-29","game_time":"10:00(ET)","kind":"set","matchup":"PHI@SAC","player":"Pedulla,Sean","player_display":"Pedulla,Sean","reason":"GLeague-Two-Way","status":"Out","team":"SAC","team_display":"SacramentoKings"}
+{"content_sha":"aabc97ebc17bfda9edad348cf37536ae2c14de174638c2b492f16cd055af2bda","fetched_at":"2026-12-29T16:37:00.793020+00:00","kind":"report","report_at":"2026-12-29T16:30:00+00:00","rows":91,"source_key":"Injury-Report_2026-12-29_11_30AM.pdf","v":1}
