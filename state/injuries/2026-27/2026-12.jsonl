@@ -7723,3 +7723,4 @@
 {"game_date":"2026-12-30","game_time":"08:00(ET)","kind":"set","matchup":"BOS@CHI","player":"Smith,Jalen","player_display":"Smith,Jalen","reason":"Injury/Illness-LeftCalfStrain","status":"Out","team":"CHI","team_display":"ChicagoBulls"}
 {"game_date":"2026-12-30","game_time":"08:00(ET)","kind":"set","matchup":"BOS@CHI","player":"Swain,Dailyn","player_display":"Swain,Dailyn","reason":"GLeague-OnAssignment","status":"Out","team":"CHI","team_display":"ChicagoBulls"}
 {"game_date":"2026-12-30","game_time":"09:00(ET)","kind":"set","matchup":"NYK@UTA","player":"Hayes,Jaxson","player_display":"Hayes,Jaxson","reason":"Injury/Illness-LeftKneeTendinitis","status":"Questionable","team":"UTA","team_display":"UtahJazz"}
+{"content_sha":"a014905f49f8f21f23d88735accada7c7c87d10a7b26106dfc5a46804dda4a16","fetched_at":"2026-12-30T18:52:01.121099+00:00","kind":"report","report_at":"2026-12-30T18:45:00+00:00","rows":52,"source_key":"Injury-Report_2026-12-30_01_45PM.pdf","v":1}
