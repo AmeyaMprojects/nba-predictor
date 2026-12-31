@@ -7932,3 +7932,4 @@
 {"game_date":"2026-12-30","kind":"drop","player":"Vukcevic,Tristan","team":"WAS"}
 {"game_date":"2026-12-30","kind":"drop","player":"Watkins,Jamir","team":"WAS"}
 {"content_sha":"aad8991c2731b1237f2e4f2887c6d26a671b90643d628b41c9205e4a474498cc","fetched_at":"2026-12-31T05:22:01.152419+00:00","kind":"report","report_at":"2026-12-31T05:15:00+00:00","rows":72,"source_key":"Injury-Report_2026-12-31_12_15AM.pdf","v":1}
+{"content_sha":"aad8991c2731b1237f2e4f2887c6d26a671b90643d628b41c9205e4a474498cc","fetched_at":"2026-12-31T05:37:01.215637+00:00","kind":"report","report_at":"2026-12-31T05:30:00+00:00","rows":72,"source_key":"Injury-Report_2026-12-31_12_30AM.pdf","v":1}
