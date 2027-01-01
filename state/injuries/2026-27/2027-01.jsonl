@@ -199,3 +199,4 @@
 {"game_date":"2027-01-01","game_time":"09:30(ET)","kind":"set","matchup":"BOS@UTA","player":"Carter,Devin","player_display":"Carter,Devin","reason":"Injury/Illness-RightWristSprain","status":"Out","team":"BOS","team_display":"BostonCeltics"}
 {"game_date":"2027-01-01","game_time":"09:30(ET)","kind":"set","matchup":"BOS@UTA","player":"Robinson,Mitchell","player_display":"Robinson,Mitchell","reason":"Rest","status":"Out","team":"BOS","team_display":"BostonCeltics"}
 {"game_date":"2027-01-01","game_time":"09:30(ET)","kind":"set","matchup":"BOS@UTA","player":"Tatum,Jayson","player_display":"Tatum,Jayson","reason":"Rest","status":"Out","team":"BOS","team_display":"BostonCeltics"}
+{"content_sha":"39f77fcdfdce9b9d5739f138e8566b6bfc717bbd485cfc7658de273a9894f479","fetched_at":"2027-01-01T19:37:01.092010+00:00","kind":"report","report_at":"2027-01-01T19:30:00+00:00","rows":68,"source_key":"Injury-Report_2027-01-01_02_30PM.pdf","v":1}
