@@ -188,3 +188,4 @@
 {"game_date":"2027-01-01","game_time":"09:30(ET)","kind":"set","matchup":"BOS@UTA","player":"Aidoo,Jonas","player_display":"Aidoo,Jonas","reason":"GLeague-Two-Way","status":"Available","team":"UTA","team_display":"UtahJazz"}
 {"game_date":"2027-01-01","game_time":"09:30(ET)","kind":"set","matchup":"BOS@UTA","player":"Hepburn,Chucky","player_display":"Hepburn,Chucky","reason":"GLeague-Two-Way","status":"Available","team":"UTA","team_display":"UtahJazz"}
 {"content_sha":"69f9e7bd607988c638bfbf94023581a0ddbd93ca6914d8ebdd625dfc161425f2","fetched_at":"2027-01-01T18:37:01.090260+00:00","kind":"report","report_at":"2027-01-01T18:30:00+00:00","rows":63,"source_key":"Injury-Report_2027-01-01_01_30PM.pdf","v":1}
+{"content_sha":"69f9e7bd607988c638bfbf94023581a0ddbd93ca6914d8ebdd625dfc161425f2","fetched_at":"2027-01-01T18:52:01.058674+00:00","kind":"report","report_at":"2027-01-01T18:45:00+00:00","rows":63,"source_key":"Injury-Report_2027-01-01_01_45PM.pdf","v":1}
