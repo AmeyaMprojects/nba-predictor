@@ -214,3 +214,4 @@
 {"game_date":"2027-01-02","game_time":"08:00(ET)","kind":"set","matchup":"LAL@CHI","player":"Sellers,Jaylin","player_display":"Sellers,Jaylin","reason":"GLeague-Two-Way","status":"Out","team":"CHI","team_display":"ChicagoBulls"}
 {"game_date":"2027-01-02","game_time":"08:00(ET)","kind":"set","matchup":"LAL@CHI","player":"Smith,Jalen","player_display":"Smith,Jalen","reason":"Injury/Illness-LeftCalfStrain","status":"Out","team":"CHI","team_display":"ChicagoBulls"}
 {"game_date":"2027-01-02","game_time":"08:00(ET)","kind":"set","matchup":"LAL@CHI","player":"Swain,Dailyn","player_display":"Swain,Dailyn","reason":"GLeague-OnAssignment","status":"Out","team":"CHI","team_display":"ChicagoBulls"}
+{"content_sha":"14c5b0e31d572ca57c6ab8ea55ff022a53a9de84ce517d4781570ee0bef2cb20","fetched_at":"2027-01-01T21:37:01.099359+00:00","kind":"report","report_at":"2027-01-01T21:30:00+00:00","rows":73,"source_key":"Injury-Report_2027-01-01_04_30PM.pdf","v":1}
