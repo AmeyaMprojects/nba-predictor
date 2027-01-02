@@ -308,3 +308,4 @@
 {"game_date":"2027-01-02","game_time":"08:30(ET)","kind":"set","matchup":"BKN@GSW","player":"Powell,Drake","player_display":"Powell,Drake","reason":"GLeague-OnAssignment","status":"Out","team":"BKN","team_display":"BrooklynNets"}
 {"game_date":"2027-01-02","game_time":"08:30(ET)","kind":"set","matchup":"BKN@GSW","player":"Saraf,Ben","player_display":"Saraf,Ben","reason":"GLeague-OnAssignment","status":"Out","team":"BKN","team_display":"BrooklynNets"}
 {"game_date":"2027-01-02","game_time":"08:30(ET)","kind":"set","matchup":"BKN@GSW","player":"Traore,Nolan","player_display":"Traore,Nolan","reason":"Injury/Illness-RightHamstringStrain","status":"Out","team":"BKN","team_display":"BrooklynNets"}
+{"content_sha":"eb3792b5991e8a5713007a252e1635c9cc10ea59efdf66cf67ec0e3e8be0b029","fetched_at":"2027-01-02T01:07:01.190671+00:00","kind":"report","report_at":"2027-01-02T01:00:00+00:00","rows":140,"source_key":"Injury-Report_2027-01-01_08_00PM.pdf","v":1}
