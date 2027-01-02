@@ -490,3 +490,4 @@
 {"game_date":"2027-01-02","game_time":"08:00(ET)","kind":"set","matchup":"LAL@CHI","player":"Giddey,Josh","player_display":"Giddey,Josh","reason":"Injury/Illness-RightLowBackSpasms","status":"Doubtful","team":"CHI","team_display":"ChicagoBulls"}
 {"game_date":"2027-01-02","game_time":"08:00(ET)","kind":"set","matchup":"LAL@CHI","player":"Sellers,Jaylin","player_display":"Sellers,Jaylin","reason":"-","status":"Available","team":"CHI","team_display":"ChicagoBulls"}
 {"game_date":"2027-01-02","game_time":"08:00(ET)","kind":"set","matchup":"LAL@CHI","player":"Swain,Dailyn","player_display":"Swain,Dailyn","reason":"Injury/Illness-LeftAnkleSprain","status":"Out","team":"CHI","team_display":"ChicagoBulls"}
+{"content_sha":"8decd921f38aa3da0f891cb2adfe32dae538504aca845fa75be982db083e82a5","fetched_at":"2027-01-02T17:52:00.936482+00:00","kind":"report","report_at":"2027-01-02T17:45:00+00:00","rows":89,"source_key":"Injury-Report_2027-01-02_12_45PM.pdf","v":1}
